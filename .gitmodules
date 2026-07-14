@@ -1,9 +1,9 @@
 [submodule "Benchmark"]
-	path = Benchmark
+	path = benchmark
 	url = git@atomgit.com:openairymax/benchmark.git
 [submodule "Deepness"]
-	path = Deepness
+	path = deepness
 	url = git@atomgit.com:openairymax/deepness.git
 [submodule "Workshop"]
-	path = Workshop
+	path = workshop
 	url = git@atomgit.com:openairymax/workshop.git
